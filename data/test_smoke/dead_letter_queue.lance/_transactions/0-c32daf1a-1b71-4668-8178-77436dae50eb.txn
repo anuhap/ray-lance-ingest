@@ -1,0 +1,4 @@
+$c32daf1a-1b71-4668-8178-77436dae50eb²ˆdoc_id ÿÿÿÿÿÿÿÿÿ*string08&raw_payload ÿÿÿÿÿÿÿÿÿ*string08%
+error_type ÿÿÿÿÿÿÿÿÿ*string08%retry_count ÿÿÿÿÿÿÿÿÿ*int3208#	failed_at ÿÿÿÿÿÿÿÿÿ*int6408"!
+lance.auto_cleanup.interval20"'
+lance.auto_cleanup.older_than14days
