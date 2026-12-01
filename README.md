@@ -124,7 +124,7 @@ Evaluated on a reproducible 2,000-document synthetic corpus (`benchmarks/run_ben
 
 ### 1. Clone & Set Up Virtual Environment
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/ray-lance-ingest.git
+git clone https://github.com/anuhap/ray-lance-ingest.git
 cd ray-lance-ingest
 
 # Create and activate virtual environment (macOS / Linux)
